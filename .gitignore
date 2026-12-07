@@ -1,0 +1,38 @@
+# Java compiled & packages
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Maven & Gradle
+target/
+build/
+.gradle/
+out/
+
+# IDEs & Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+*.suo
+*.swp
+
+# Web / Frontend & Env
+node_modules/
+dist/
+.env
+.env.local
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
