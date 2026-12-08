@@ -1,10 +1,6 @@
 # MISY2213 Project
 
-FMV Işık Üniversitesi **MISY2213** dersi dönem projesi.
-
-## Teknoloji Yığını
-- **Frontend:** HTML, CSS
-- **Backend:** Java
+FMV Işık Üniversitesi **MISY2213** dersi dönem projesi
 
 ## Ekip Çalışma Kuralları (Conflict Önleme)
 1. **Her işe `main`'i güncelleyerek başla:**
@@ -25,4 +21,4 @@ FMV Işık Üniversitesi **MISY2213** dersi dönem projesi.
 4. **GitHub üzerinden `main` branch'ine Pull Request (PR) aç:**
    - Senden önce başka bir PR birleştirildiyse, merge etmeden önce PR sayfasındaki **Update branch** butonuna bas.
    - Merge sonrası eski branch otomatik silinir; yeni görev için tekrar `main`'den yeni branch aç.
-5. **Aynı dosyayı aynı anda düzenleme:** HTML/CSS/Java dosyalarını görev bazlı bölüşün; ortak dosyalarda değişiklik yapmadan ekibe haber verin.
+5. **Aynı dosyayı aynı anda düzenleme:** HTML/CSS dosyalarını görev bazlı bölüşün; ortak dosyalarda değişiklik yapmadan ekibe haber verin.
