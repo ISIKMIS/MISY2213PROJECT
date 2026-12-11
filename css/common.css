@@ -1,12 +1,12 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-    --background: #F5F0E6;
-    --dark: #202724;
-    --gold: #B18A50;
-    --terracotta: #985E4A;
-    --text: #262925;
+    --background: #FFEED9;
+    --dark: #1A4C59;
+    --gold: #C18652;
+    --sand: #E9C5A2;
+    --card: #FFF8F0;
+    --muted: #486E78;
 }
 
 * {
@@ -18,7 +18,7 @@
 body {
     font-family: 'Inter', sans-serif;
     background-color: var(--background);
-    color: var(--text);
+    color: var(--dark);
     line-height: 1.6;
 }
 
@@ -30,6 +30,7 @@ a {
 .site-header {
     background-color: var(--dark);
     color: var(--background);
+    border-bottom: 3px solid var(--gold);
     padding: 24px 7%;
     display: flex;
     justify-content: space-between;
@@ -39,7 +40,7 @@ a {
 .logo {
     font-size: 22px;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 4px;
 }
 
 .main-nav {
@@ -53,21 +54,22 @@ a {
 }
 
 .main-nav a:hover {
-    color: var(--gold);
+    color: var(--sand);
 }
 
 .site-footer {
     background-color: var(--dark);
     color: var(--background);
+    border-top: 3px solid var(--gold);
     text-align: center;
     padding: 25px;
     margin-top: 70px;
-    font-size: 13px;
+    font-size: 15px;
 }
 
 .container {
     width: 86%;
-    max-width: 1200px;
+    max-width: 1500px;
     margin: auto;
 }
 
