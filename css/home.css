@@ -93,21 +93,14 @@
 }
 
 .featured-grid {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    padding: 10px 0 20px;
-    scrollbar-width: thin;
-    scrollbar-color: var(--gold) var(--sand);
 }
 
 .place-card {
-    flex: 0 0 31%;
-    scroll-snap-align: start;
     background-color: var(--card);
-    border: 1px solid var(--sand);
+    border: 2px solid var(--sand);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     overflow: hidden;
     border-radius: 5px;
@@ -141,9 +134,29 @@
     color: var(--muted);
 }
 
+.featured-more {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.more-button {
+    display: inline-block;
+    background-color: var(--dark);
+    color: var(--background);
+    padding: 13px 32px;
+    font-weight: 600;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.more-button:hover {
+    background-color: var(--gold);
+    color: var(--background);
+}
+
 @media (max-width: 800px) {
-    .place-card {
-        flex: 0 0 46%;
+    .featured-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -157,7 +170,7 @@
         font-size: 38px;
     }
 
-    .place-card {
-        flex: 0 0 85%;
+    .featured-grid {
+        grid-template-columns: 1fr;
     }
 }
