@@ -76,3 +76,78 @@
         font-size: 36px;
     }
 }
+
+.neighborhood-strip {
+    padding: 45px 0 10px;
+}
+
+.neighborhood-strip .container {
+    max-width: 1180px;
+    padding-top: 45px;
+    border-top: 1px solid var(--sand);
+}
+
+.neighborhood-heading {
+    max-width: 720px;
+    margin-bottom: 28px;
+}
+
+.neighborhood-heading h2 {
+    font-size: 28px;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.neighborhood-heading p {
+    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+.neighborhood-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.neighborhood-card {
+    background-color: var(--card);
+    border: 1px solid var(--sand);
+    border-radius: 6px;
+    padding: 14px;
+}
+
+.neighborhood-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    border: 1px solid var(--sand);
+}
+
+.neighborhood-card figcaption {
+    padding-top: 14px;
+}
+
+.neighborhood-card strong {
+    display: block;
+    font-size: 16px;
+    color: var(--dark);
+    margin-bottom: 4px;
+}
+
+.neighborhood-card span {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+    .neighborhood-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .neighborhood-heading h2 {
+        font-size: 24px;
+    }
+}

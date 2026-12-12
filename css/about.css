@@ -66,6 +66,17 @@
     border-top: 1px solid var(--sand);
 }
 
+.member-photo-cell {
+    padding: 6px;
+}
+
+.member-photo-cell img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
 .member-detail {
     font-size: 13px;
     color: var(--dark);
@@ -95,5 +106,54 @@
 
     .member-detail {
         padding: 10px 14px;
+    }
+}
+
+.walk-gallery {
+    padding: 40px 0 10px;
+}
+
+.walk-gallery .container {
+    max-width: 960px;
+    padding-top: 45px;
+    border-top: 1px solid var(--sand);
+}
+
+.walk-heading {
+    margin-bottom: 26px;
+}
+
+.walk-heading h2 {
+    font-size: 28px;
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+.walk-heading p {
+    color: var(--muted);
+}
+
+.walk-grid {
+    display: grid;
+    grid-template-columns: 9fr 16fr 9fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.walk-grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    border: 1px solid var(--sand);
+}
+
+@media (max-width: 650px) {
+    .walk-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .walk-heading h2 {
+        font-size: 24px;
     }
 }
