@@ -1,0 +1,99 @@
+.about-section {
+    padding: 70px 0 20px;
+}
+
+.about-section .container {
+    max-width: 960px;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h1 {
+    font-size: 38px;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.team-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.member-card {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--card);
+    border: 1px solid var(--sand);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.member-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold);
+}
+
+.member-name {
+    background-color: var(--dark);
+    color: var(--background);
+    border-bottom: 4px solid var(--gold);
+    font-size: 26px;
+    font-weight: 700;
+    text-align: left;
+    padding: 20px 24px;
+}
+
+.member-bio {
+    font-size: 15px;
+    color: var(--muted);
+    padding: 16px 24px;
+}
+
+.member-info-label {
+    width: 90px;
+    background-color: var(--sand);
+    color: var(--dark);
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    border-top: 1px solid var(--sand);
+}
+
+.member-detail {
+    font-size: 13px;
+    color: var(--dark);
+    padding: 10px 20px;
+    border-top: 1px solid var(--sand);
+    word-break: break-word;
+}
+
+.member-detail strong {
+    color: var(--gold);
+}
+
+@media (max-width: 650px) {
+    .member-name {
+        font-size: 22px;
+        padding: 16px 18px;
+    }
+
+    .member-bio {
+        font-size: 14px;
+        padding: 14px 18px;
+    }
+
+    .member-info-label {
+        width: 65px;
+    }
+
+    .member-detail {
+        padding: 10px 14px;
+    }
+}
