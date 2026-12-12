@@ -1,0 +1,270 @@
+/* Hero Banner */
+.hero-banner {
+    background-color: var(--dark);
+    color: var(--background);
+    border-bottom: 3px solid var(--gold);
+    padding: 50px 0 60px;
+}
+
+.hero-banner .container,
+.content-section .container,
+.plan-section .container,
+.details-section .container {
+    max-width: 1180px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    gap: 44px;
+    align-items: center;
+}
+
+.hero-tag {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--sand);
+    margin-bottom: 12px;
+}
+
+.hero-info h1 {
+    font-size: 50px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.hero-summary {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--background);
+    border-left: 3px solid var(--gold);
+    padding-left: 18px;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+    border: 2px solid var(--gold);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Content Sections */
+.content-section {
+    padding: 55px 0 0;
+}
+
+.content-section .container {
+    padding-bottom: 55px;
+    border-bottom: 1px solid var(--sand);
+}
+
+.section-intro {
+    max-width: 720px;
+    margin-bottom: 30px;
+}
+
+.section-intro h2 {
+    font-size: 30px;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.section-intro p {
+    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+/* Keep full original aspect ratio on all photos */
+.content-section img,
+.plan-section img,
+.details-section img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    border: 1px solid var(--sand);
+}
+
+/* Section 1: 4:3 landscape + two 3:4 portraits = equal height naturally */
+.courtyard-grid {
+    display: grid;
+    grid-template-columns: 16fr 9fr 9fr;
+    gap: 22px;
+    align-items: start;
+}
+
+/* Section 2: Scale Model Spotlight Card */
+.plan-section {
+    padding: 55px 0 0;
+}
+
+.plan-card {
+    background-color: var(--card);
+    border: 1px solid var(--sand);
+    border-radius: 6px;
+    padding: 36px;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 38px;
+    align-items: center;
+}
+
+.plan-text h2 {
+    font-size: 30px;
+    color: var(--dark);
+    margin-bottom: 14px;
+}
+
+.plan-text p {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.fact-box {
+    border-left: 3px solid var(--gold);
+    padding-left: 14px;
+}
+
+.fact-box strong {
+    display: block;
+    font-size: 14px;
+    color: var(--dark);
+    margin-bottom: 2px;
+}
+
+.fact-box span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* Section 3: Prayer Hall Domes and Piers */
+.dome-pair {
+    display: grid;
+    grid-template-columns: 16fr 9fr;
+    gap: 22px;
+    margin-bottom: 24px;
+    align-items: start;
+}
+
+.piers-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.center-note {
+    background-color: var(--card);
+    border: 1px solid var(--sand);
+    border-top: 3px solid var(--gold);
+    border-radius: 6px;
+    padding: 28px 24px;
+}
+
+.center-note h3 {
+    font-size: 21px;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.center-note p {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.75;
+    margin-bottom: 12px;
+}
+
+.center-note p:last-child {
+    margin-bottom: 0;
+}
+
+/* Section 4: Craftsmanship Detail Cards */
+.details-section {
+    padding: 55px 0 10px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.detail-card {
+    background-color: var(--card);
+    border: 1px solid var(--sand);
+    border-radius: 6px;
+    padding: 14px;
+}
+
+.detail-card figcaption {
+    padding-top: 14px;
+}
+
+.detail-card strong {
+    display: block;
+    font-size: 16px;
+    color: var(--dark);
+    margin-bottom: 4px;
+}
+
+.detail-card span {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .hero-grid,
+    .plan-card {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .hero-info h1 {
+        font-size: 38px;
+    }
+
+    .courtyard-grid,
+    .dome-pair,
+    .piers-grid,
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .hero-banner {
+        padding: 34px 0 40px;
+    }
+
+    .hero-info h1 {
+        font-size: 32px;
+    }
+
+    .plan-card {
+        padding: 22px;
+    }
+
+    .facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-intro h2,
+    .plan-text h2 {
+        font-size: 25px;
+    }
+}
