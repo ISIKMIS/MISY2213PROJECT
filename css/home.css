@@ -37,7 +37,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(26, 76, 89, 0.58);
+    background-color: rgba(76, 122, 134, 0.45);
     z-index: 1;
 }
 
@@ -94,7 +94,7 @@
 
 .featured-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 25px;
 }
 
@@ -120,16 +120,19 @@
     display: block;
 }
 
-.place-card-content {
+.place-card figcaption {
     padding: 22px;
 }
 
-.place-card h3 {
+.place-card strong {
+    display: block;
+    font-size: 18px;
     color: var(--dark);
     margin-bottom: 8px;
 }
 
-.place-card p {
+.place-card span {
+    display: block;
     font-size: 14px;
     color: var(--muted);
 }
@@ -156,7 +159,7 @@
 
 @media (max-width: 800px) {
     .featured-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr 1fr;
     }
 }
 
