@@ -86,7 +86,7 @@
 /* Group 1 & Group 2: Three equal vertical photos side by side */
 .gallery-three {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 24px;
 }
 
@@ -124,7 +124,31 @@
     display: grid;
     grid-template-columns: 3fr 4fr 4fr;
     gap: 24px;
-    align-items: start;
+    align-items: stretch;
+}
+
+.medusa-card {
+    background-color: var(--card);
+    border: 1px solid var(--sand);
+    border-radius: 6px;
+    padding: 14px;
+}
+
+.medusa-card figcaption {
+    padding-top: 14px;
+}
+
+.medusa-card strong {
+    display: block;
+    font-size: 16px;
+    color: var(--dark);
+    margin-bottom: 4px;
+}
+
+.medusa-card span {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
 }
 
 .medusa-text {
@@ -161,7 +185,8 @@
         font-size: 15px;
     }
 
-    .group-split {
+    .group-split,
+    .medusa-gallery {
         grid-template-columns: 1fr;
         gap: 24px;
     }
