@@ -1,61 +1,88 @@
-/* Main Building Detail Section */
-.place-detail {
-    padding-top: 40px;
-    padding-right: 0;
-    padding-bottom: 20px;
-    padding-left: 0;
-}
-
-.place-detail .container {
-    max-width: 1360px;
-}
-
-.place-header {
+/* Hero section - change background or padding here */
+.hero-banner {
+    background-color: var(--dark);
+    color: var(--background);
+    border-bottom: 3px solid var(--gold);
+    padding: 45px 0 50px;
     text-align: center;
-    margin-bottom: 45px;
 }
 
-.place-header h1 {
-    font-size: 46px;
-    color: var(--dark);
-    margin-bottom: 5px;
+.hero-banner .container,
+.place-detail .container {
+    max-width: 1180px;
 }
 
-.place-slogan {
-    font-size: 16px;
-    color: var(--muted);
-    letter-spacing: 0.5px;
-}
-
-/* Three-Column Layered Info & Photo Layout */
-.place-layout {
-    display: grid;
-    grid-template-columns: 1fr 1.6fr 1fr;
-    gap: 35px;
-    align-items: center;
-}
-
-.info-column {
-    display: flex;
-    flex-direction: column;
-    gap: 35px;
-}
-
-.info-block {
-    border-left: 3px solid var(--gold);
-    padding-left: 20px;
-}
-
-.info-block h2 {
-    font-size: 20px;
-    color: var(--dark);
+.hero-tag {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--sand);
     margin-bottom: 10px;
 }
 
-.info-block p {
+/* Main page title size */
+.hero-banner h1 {
+    font-size: 44px;
+    line-height: 1.15;
+    margin-bottom: 10px;
+}
+
+.hero-slogan {
+    font-size: 16px;
+    color: var(--sand);
+}
+
+/* Photo + timeline layout */
+.place-detail {
+    padding: 50px 0 20px;
+}
+
+.place-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 44px;
+    align-items: center;
+}
+
+/* Vertical line on the left of the 4 layers */
+.layers-timeline {
+    border-left: 3px solid var(--gold);
+    padding-left: 25px;
+}
+
+.layer-item {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--sand);
+}
+
+.layer-item:first-child {
+    padding-top: 0;
+}
+
+.layer-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.layer-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 4px;
+}
+
+.layer-item h2 {
+    font-size: 20px;
+    color: var(--dark);
+    margin-bottom: 6px;
+}
+
+.layer-item p {
     font-size: 15px;
     color: var(--muted);
-    line-height: 1.75;
+    line-height: 1.7;
 }
 
 .place-photo img {
@@ -66,12 +93,9 @@
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
-/* Around the Building Section */
+/* Bottom neighborhood section */
 .neighborhood-strip {
-    padding-top: 45px;
-    padding-right: 0;
-    padding-bottom: 10px;
-    padding-left: 0;
+    padding: 45px 0 10px;
 }
 
 .neighborhood-strip .container {

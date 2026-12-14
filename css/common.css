@@ -8,6 +8,14 @@
     --muted: #486E78;
 }
 
+/* Per-page subtle accent colors */
+body.page-yerebatan { --gold: #2E8B82; }
+body.page-ayasofya { --gold: #C18652; }
+body.page-sultanahmet { --gold: #3B7EA1; }
+body.page-kapalicarsi { --gold: #B85D3B; }
+body.page-topkapi { --gold: #8C6239; }
+body.page-cagaloglu { --gold: #9E5A47; }
+
 /* Reset & Base Styles */
 * {
     margin: 0;
