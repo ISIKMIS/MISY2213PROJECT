@@ -1,5 +1,9 @@
+/* Places Page Header */
 .places-section {
-    padding: 50px 0 20px;
+    padding-top: 50px;
+    padding-right: 0;
+    padding-bottom: 20px;
+    padding-left: 0;
 }
 
 .places-section .container {
@@ -20,11 +24,15 @@
     color: var(--muted);
 }
 
+/* Place List Items */
 .place-item {
     display: flex;
     align-items: center;
     gap: 40px;
-    padding: 35px 0;
+    padding-top: 35px;
+    padding-right: 0;
+    padding-bottom: 35px;
+    padding-left: 0;
     border-bottom: 1px solid var(--sand);
 }
 
@@ -34,8 +42,8 @@
 
 .place-item img {
     width: 340px;
+    height: 270px;
     flex-shrink: 0;
-    aspect-ratio: 5 / 4;
     object-fit: cover;
     object-position: center 20%;
     display: block;
@@ -63,7 +71,8 @@
     line-height: 1.75;
 }
 
-@media (max-width: 750px) {
+/* Tablet */
+@media (max-width: 900px) {
     .place-item {
         flex-direction: column;
         align-items: flex-start;
@@ -73,7 +82,10 @@
     .place-item img {
         width: 100%;
     }
+}
 
+/* Mobile */
+@media (max-width: 650px) {
     .place-text h2 {
         font-size: 26px;
     }
