@@ -31,7 +31,7 @@
 .place-layout {
     display: grid;
     grid-template-columns: 1fr 1.6fr 1fr;
-    gap: 36px;
+    gap: 35px;
     align-items: center;
 }
 
@@ -43,7 +43,7 @@
 
 .info-block {
     border-left: 3px solid var(--gold);
-    padding-left: 18px;
+    padding-left: 20px;
 }
 
 .info-block h2 {
@@ -82,7 +82,7 @@
 
 .neighborhood-heading {
     max-width: 720px;
-    margin-bottom: 28px;
+    margin-bottom: 30px;
 }
 
 .neighborhood-heading h2 {
@@ -100,17 +100,17 @@
 .neighborhood-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 24px;
+    gap: 25px;
 }
 
 .neighborhood-card {
     background-color: var(--card);
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding-top: 14px;
-    padding-right: 14px;
-    padding-bottom: 14px;
-    padding-left: 14px;
+    padding-top: 15px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
 }
 
 .neighborhood-card img {
@@ -122,14 +122,14 @@
 }
 
 .neighborhood-card figcaption {
-    padding-top: 14px;
+    padding-top: 15px;
 }
 
 .neighborhood-card strong {
     display: block;
     font-size: 16px;
     color: var(--dark);
-    margin-bottom: 4px;
+    margin-bottom: 5px;
 }
 
 .neighborhood-card span {
@@ -152,19 +152,11 @@
         margin-bottom: auto;
         margin-left: auto;
     }
-
-    .place-header h1 {
-        font-size: 36px;
-    }
 }
 
 /* Mobile */
 @media (max-width: 650px) {
     .neighborhood-grid {
         grid-template-columns: 1fr;
-    }
-
-    .neighborhood-heading h2 {
-        font-size: 24px;
     }
 }

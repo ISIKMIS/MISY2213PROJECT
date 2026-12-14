@@ -55,7 +55,7 @@
 .hero h1 {
     font-size: 56px;
     line-height: 1.15;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
 }
 
 .hero p {
@@ -68,10 +68,10 @@
     display: inline-block;
     background-color: var(--dark);
     color: var(--background);
-    padding-top: 13px;
-    padding-right: 28px;
-    padding-bottom: 13px;
-    padding-left: 28px;
+    padding-top: 15px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+    padding-left: 30px;
     font-weight: 600;
     border-radius: 3px;
     transition: 0.3s;
@@ -134,17 +134,17 @@
 }
 
 .place-card figcaption {
-    padding-top: 22px;
-    padding-right: 22px;
-    padding-bottom: 22px;
-    padding-left: 22px;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
 }
 
 .place-card strong {
     display: block;
     font-size: 18px;
     color: var(--dark);
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 .place-card span {
@@ -162,10 +162,10 @@
     display: inline-block;
     background-color: var(--dark);
     color: var(--background);
-    padding-top: 13px;
-    padding-right: 32px;
-    padding-bottom: 13px;
-    padding-left: 32px;
+    padding-top: 15px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+    padding-left: 30px;
     font-weight: 600;
     border-radius: 3px;
     transition: 0.3s;
@@ -221,10 +221,6 @@
         height: auto;
         min-height: 420px;
         padding-top: 145px;
-    }
-
-    .hero h1 {
-        font-size: 38px;
     }
 
     .featured-grid {

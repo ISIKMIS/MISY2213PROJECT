@@ -53,7 +53,7 @@
 .place-text h2 {
     font-size: 32px;
     color: var(--dark);
-    margin-bottom: 14px;
+    margin-bottom: 15px;
 }
 
 .place-text h2 a {
@@ -81,12 +81,5 @@
 
     .place-item img {
         width: 100%;
-    }
-}
-
-/* Mobile */
-@media (max-width: 650px) {
-    .place-text h2 {
-        font-size: 26px;
     }
 }
