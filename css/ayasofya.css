@@ -2,7 +2,7 @@
 .hero-section {
     position: relative;
     width: 100%;
-    height: calc(100vh - 86px);
+    height: 90vh;
     min-height: 460px;
     overflow: hidden;
 }
@@ -56,7 +56,10 @@
     background-color: var(--dark);
     border-top: 3px solid var(--gold);
     border-bottom: 3px solid var(--gold);
-    padding: 24px 0;
+    padding-top: 24px;
+    padding-right: 0;
+    padding-bottom: 24px;
+    padding-left: 0;
 }
 
 .facts-bar .container,
@@ -91,7 +94,10 @@
 
 /* Shared Section Spacing & Image Rules */
 .exterior-section {
-    padding: 55px 0 0;
+    padding-top: 55px;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
 }
 
 .exterior-section .container {
@@ -136,14 +142,20 @@
 
 /* Section 2: Narthex Cream Showcase Card */
 .narthex-section {
-    padding: 55px 0 0;
+    padding-top: 55px;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
 }
 
 .narthex-card {
     background-color: var(--card);
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding: 36px;
+    padding-top: 36px;
+    padding-right: 36px;
+    padding-bottom: 36px;
+    padding-left: 36px;
 }
 
 .narthex-header {
@@ -191,7 +203,10 @@
 
 /* Section 3: Main Hall Pair + Detail Cards */
 .hall-section {
-    padding: 55px 0 10px;
+    padding-top: 55px;
+    padding-right: 0;
+    padding-bottom: 10px;
+    padding-left: 0;
 }
 
 .hall-pair {
@@ -212,7 +227,10 @@
     background-color: var(--card);
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding: 14px;
+    padding-top: 14px;
+    padding-right: 14px;
+    padding-bottom: 14px;
+    padding-left: 14px;
 }
 
 .hall-card figcaption {
@@ -300,7 +318,10 @@
     }
 
     .narthex-card {
-        padding: 22px;
+        padding-top: 22px;
+        padding-right: 22px;
+        padding-bottom: 22px;
+        padding-left: 22px;
     }
 
     .section-intro h2,

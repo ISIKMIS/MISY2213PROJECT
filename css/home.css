@@ -1,3 +1,4 @@
+/* Transparent Home Header */
 .site-header {
     position: absolute;
     top: 0;
@@ -8,14 +9,18 @@
     border-bottom: none;
 }
 
+/* Hero Video Section */
 .hero {
     position: relative;
     width: 100%;
-    aspect-ratio: 16 / 9;
+    height: 100vh;
     min-height: 520px;
     display: flex;
     align-items: center;
-    padding: 120px 7% 80px;
+    padding-top: 120px;
+    padding-right: 7%;
+    padding-bottom: 80px;
+    padding-left: 7%;
     background-color: var(--dark);
     color: var(--background);
     overflow: hidden;
@@ -61,21 +66,28 @@
 
 .hero-button {
     display: inline-block;
-    background-color: var(--gold);
+    background-color: var(--dark);
     color: var(--background);
-    padding: 13px 28px;
+    padding-top: 13px;
+    padding-right: 28px;
+    padding-bottom: 13px;
+    padding-left: 28px;
     font-weight: 600;
     border-radius: 3px;
     transition: 0.3s;
 }
 
 .hero-button:hover {
-    background-color: var(--sand);
-    color: var(--dark);
+    background-color: var(--gold);
+    color: var(--background);
 }
 
+/* Featured Places Section */
 .featured {
-    padding: 80px 0 55px;
+    padding-top: 80px;
+    padding-right: 0;
+    padding-bottom: 55px;
+    padding-left: 0;
 }
 
 .section-heading {
@@ -99,6 +111,7 @@
 }
 
 .place-card {
+    display: block;
     background-color: var(--card);
     border: 2px solid var(--sand);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
@@ -114,14 +127,17 @@
 
 .place-card img {
     width: 100%;
-    aspect-ratio: 5 / 4;
+    height: 280px;
     object-fit: cover;
     object-position: center 20%;
     display: block;
 }
 
 .place-card figcaption {
-    padding: 22px;
+    padding-top: 22px;
+    padding-right: 22px;
+    padding-bottom: 22px;
+    padding-left: 22px;
 }
 
 .place-card strong {
@@ -146,7 +162,10 @@
     display: inline-block;
     background-color: var(--dark);
     color: var(--background);
-    padding: 13px 32px;
+    padding-top: 13px;
+    padding-right: 32px;
+    padding-bottom: 13px;
+    padding-left: 32px;
     font-weight: 600;
     border-radius: 3px;
     transition: 0.3s;
@@ -157,29 +176,12 @@
     color: var(--background);
 }
 
-@media (max-width: 800px) {
-    .featured-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-}
-
-@media (max-width: 650px) {
-    .hero {
-        min-height: 420px;
-        padding-top: 145px;
-    }
-
-    .hero h1 {
-        font-size: 38px;
-    }
-
-    .featured-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
+/* Along the Historic Streets Gallery */
 .street-moments {
-    padding: 0 0 25px;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 25px;
+    padding-left: 0;
 }
 
 .street-moments .container {
@@ -202,8 +204,30 @@
     border: 1px solid var(--sand);
 }
 
-@media (max-width: 850px) {
+/* Tablet */
+@media (max-width: 900px) {
+    .featured-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
     .moments-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .hero {
+        height: auto;
+        min-height: 420px;
+        padding-top: 145px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .featured-grid {
         grid-template-columns: 1fr;
     }
 }

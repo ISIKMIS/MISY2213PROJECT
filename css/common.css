@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
+/* Color Variables */
 :root {
     --background: #FFEED9;
     --dark: #1A4C59;
@@ -9,6 +8,7 @@
     --muted: #486E78;
 }
 
+/* Reset & Base Styles */
 * {
     margin: 0;
     padding: 0;
@@ -16,7 +16,7 @@
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: Arial, sans-serif;
     background-color: var(--background);
     color: var(--dark);
     line-height: 1.6;
@@ -27,11 +27,15 @@ a {
     color: inherit;
 }
 
+/* Site Header & Navigation */
 .site-header {
     background-color: var(--dark);
     color: var(--background);
     border-bottom: 3px solid var(--gold);
-    padding: 24px 7%;
+    padding-top: 24px;
+    padding-right: 7%;
+    padding-bottom: 24px;
+    padding-left: 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -57,11 +61,15 @@ a {
     color: var(--sand);
 }
 
+/* Site Footer */
 .site-footer {
     background-color: var(--dark);
     color: var(--background);
     border-top: 3px solid var(--gold);
-    padding: 40px 0 28px;
+    padding-top: 40px;
+    padding-right: 0;
+    padding-bottom: 28px;
+    padding-left: 0;
     margin-top: 70px;
     font-size: 15px;
 }
@@ -116,22 +124,32 @@ a {
     margin-top: 6px;
 }
 
+/* Shared Layout & Back Button */
 .container {
     width: 86%;
     max-width: 1500px;
-    margin: auto;
+    margin-top: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-left: auto;
 }
 
 .back-to-places {
     text-align: center;
-    padding: 45px 0 0;
+    padding-top: 45px;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
 }
 
 .back-button {
     display: inline-block;
     background-color: var(--dark);
     color: var(--background);
-    padding: 13px 32px;
+    padding-top: 13px;
+    padding-right: 32px;
+    padding-bottom: 13px;
+    padding-left: 32px;
     font-weight: 600;
     border-radius: 3px;
     transition: 0.3s;
@@ -142,6 +160,7 @@ a {
     color: var(--background);
 }
 
+/* Mobile */
 @media (max-width: 650px) {
     .site-header {
         flex-direction: column;

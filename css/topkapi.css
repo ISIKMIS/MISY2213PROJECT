@@ -2,7 +2,7 @@
 .hero-section {
     position: relative;
     width: 100%;
-    height: calc(100vh - 86px);
+    height: 90vh;
     min-height: 460px;
     overflow: hidden;
 }
@@ -42,7 +42,10 @@
 
 /* Content Section */
 .content-section {
-    padding: 50px 0 0;
+    padding-top: 50px;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
 }
 
 .content-section .container {
@@ -89,7 +92,10 @@
     background-color: var(--card);
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding: 14px;
+    padding-top: 14px;
+    padding-right: 14px;
+    padding-bottom: 14px;
+    padding-left: 14px;
 }
 
 .divan-card figcaption,
@@ -99,10 +105,10 @@
 
 .divan-card strong,
 .relic-card strong {
-    display: block;
     font-size: 16px;
     color: var(--dark);
     margin-bottom: 4px;
+    display: block;
 }
 
 .divan-card span,
@@ -139,7 +145,10 @@
     grid-template-columns: 1.4fr 1fr;
     gap: 36px;
     align-items: center;
-    margin: 45px 0;
+    margin-top: 45px;
+    margin-right: 0;
+    margin-bottom: 45px;
+    margin-left: 0;
 }
 
 .armor-pair.reverse {
@@ -185,7 +194,10 @@
 
 .center-text {
     text-align: center;
-    padding: 0 10px;
+    padding-top: 0;
+    padding-right: 10px;
+    padding-bottom: 0;
+    padding-left: 10px;
 }
 
 .center-text h2 {
@@ -206,11 +218,16 @@
     line-height: 1.75;
 }
 
-.center-divider {
-    width: 60px;
-    height: 2px;
-    background-color: var(--gold);
-    margin: 24px auto;
+.center-block {
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+    border-bottom: 2px solid var(--gold);
+}
+
+.center-block:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border-bottom: none;
 }
 
 /* Final Sacred Relics Section */
@@ -245,11 +262,10 @@
 
     .center-text {
         text-align: left;
-        padding: 0;
-    }
-
-    .center-divider {
-        margin: 20px 0;
+        padding-top: 0;
+        padding-right: 0;
+        padding-bottom: 0;
+        padding-left: 0;
     }
 }
 
