@@ -1,4 +1,4 @@
-/* Hero Section */
+/* Hero image and title overlay (change height here) */
 .hero-section {
     position: relative;
     width: 100%;
@@ -86,7 +86,7 @@
     border: 1px solid var(--sand);
 }
 
-/* Group 1 & Group 2: Three equal vertical photos side by side */
+/* 3-column photo rows */
 .gallery-three {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -121,7 +121,7 @@
     margin-left: auto;
 }
 
-/* Medusa Section */
+/* Medusa cards at bottom */
 .medusa-section {
     padding-top: 30px;
     padding-right: 0;
