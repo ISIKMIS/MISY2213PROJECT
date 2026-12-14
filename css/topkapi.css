@@ -25,9 +25,9 @@
 }
 
 .hero-text h1 {
-    font-size: 52px;
+    font-size: 50px;
     line-height: 1.15;
-    margin-bottom: 14px;
+    margin-bottom: 15px;
     -webkit-text-stroke: 1.5px var(--dark);
     paint-order: stroke fill;
 }
@@ -43,8 +43,8 @@
 /* Content Section */
 .content-section {
     padding-top: 50px;
-    padding-right: 0;
     padding-bottom: 0;
+    padding-right: 0;
     padding-left: 0;
 }
 
@@ -54,6 +54,20 @@
     border-bottom: 1px solid var(--sand);
 }
 
+.content-section:last-of-type .container {
+    border-bottom: none;
+    padding-bottom: 10px;
+}
+
+/* Keep original aspect ratio on gallery images */
+.content-section img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border: 1px solid var(--sand);
+}
+
+/* Section Headings & Intro Text */
 .section-intro {
     max-width: 740px;
     margin-bottom: 30px;
@@ -62,7 +76,7 @@
 .section-intro h2 {
     font-size: 30px;
     color: var(--dark);
-    margin-bottom: 12px;
+    margin-bottom: 10px;
 }
 
 .section-intro p {
@@ -71,44 +85,104 @@
     line-height: 1.75;
 }
 
-/* Keep original aspect ratio on gallery images */
-.content-section img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 5px;
-    border: 1px solid var(--sand);
+.sub-intro {
+    max-width: 740px;
+    margin-top: 50px;
+    margin-bottom: 25px;
 }
 
-/* Three vertical photos side by side */
+.sub-intro h3 {
+    font-size: 24px;
+    color: var(--dark);
+    margin-bottom: 10px;
+}
+
+.sub-intro p {
+    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+/* Image & Text Layouts (Side-by-Side & Stacked) */
 .gallery-three {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 24px;
+    gap: 25px;
 }
 
+.gallery-flag {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.gallery-wide {
+    width: 100%;
+}
+
+.armor-pair {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-top: 45px;
+    margin-right: 0;
+    margin-bottom: 45px;
+    margin-left: 0;
+}
+
+.armor-pair-reverse {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 35px;
+    align-items: center;
+    margin-top: 45px;
+    margin-right: 0;
+    margin-bottom: 45px;
+    margin-left: 0;
+}
+
+.pair-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.pair-text {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.center-text-row {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1.1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Gallery Cards */
 .divan-card,
 .relic-card {
     background-color: var(--card);
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding-top: 14px;
-    padding-right: 14px;
-    padding-bottom: 14px;
-    padding-left: 14px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-right: 15px;
+    padding-left: 15px;
 }
 
 .divan-card figcaption,
 .relic-card figcaption {
-    padding-top: 14px;
+    padding-top: 15px;
 }
 
 .divan-card strong,
 .relic-card strong {
     font-size: 16px;
     color: var(--dark);
-    margin-bottom: 4px;
     display: block;
+    margin-bottom: 5px;
 }
 
 .divan-card span,
@@ -118,78 +192,22 @@
     line-height: 1.6;
 }
 
-/* Wide single landscape photo */
-.gallery-wide {
-    width: 100%;
-}
-
-.sub-intro {
-    margin-top: 50px;
-    margin-bottom: 24px;
-}
-
-.sub-intro h3 {
-    font-size: 24px;
-    color: var(--dark);
-    margin-bottom: 10px;
-}
-
-/* Spacing between rows inside a section */
-.gallery-row {
-    margin-bottom: 24px;
-}
-
-/* Alternating helmet + armor pairs */
-.armor-pair {
-    display: grid;
-    grid-template-columns: 1.4fr 1fr;
-    gap: 36px;
-    align-items: center;
-    margin-top: 45px;
-    margin-right: 0;
-    margin-bottom: 45px;
-    margin-left: 0;
-}
-
-.armor-pair.reverse {
-    grid-template-columns: 1fr 1.4fr;
-}
-
-.pair-photos {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 18px;
-}
-
-.pair-text {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-}
-
+/* Armor Notes & Center Text Blocks */
 .pair-note {
     border-left: 3px solid var(--gold);
-    padding-left: 16px;
+    padding-left: 15px;
 }
 
 .pair-note h3 {
     font-size: 20px;
     color: var(--dark);
-    margin-bottom: 6px;
+    margin-bottom: 5px;
 }
 
 .pair-note p {
     font-size: 15px;
     color: var(--muted);
     line-height: 1.7;
-}
-
-/* Photo Left, Text Center, Photo Right (Treasury & Jewels) */
-.center-text-row {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr 1.1fr;
-    gap: 32px;
-    align-items: center;
 }
 
 .center-text {
@@ -203,13 +221,13 @@
 .center-text h2 {
     font-size: 28px;
     color: var(--dark);
-    margin-bottom: 14px;
+    margin-bottom: 15px;
 }
 
 .center-text h3 {
     font-size: 20px;
     color: var(--dark);
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 .center-text p {
@@ -219,8 +237,8 @@
 }
 
 .center-block {
-    padding-bottom: 24px;
-    margin-bottom: 24px;
+    padding-bottom: 25px;
+    margin-bottom: 25px;
     border-bottom: 2px solid var(--gold);
 }
 
@@ -228,12 +246,6 @@
     padding-bottom: 0;
     margin-bottom: 0;
     border-bottom: none;
-}
-
-/* Final Sacred Relics Section */
-.relic-section .container {
-    border-bottom: none;
-    padding-bottom: 10px;
 }
 
 /* Tablet Screens */
@@ -245,23 +257,14 @@
         max-width: none;
     }
 
-    .hero-text h1 {
-        font-size: 38px;
-    }
-
-    .hero-text p {
-        font-size: 15px;
-    }
-
     .armor-pair,
-    .armor-pair.reverse,
+    .armor-pair-reverse,
     .center-text-row {
         grid-template-columns: 1fr;
-        gap: 24px;
+        gap: 25px;
     }
 
     .center-text {
-        text-align: left;
         padding-top: 0;
         padding-right: 0;
         padding-bottom: 0;
@@ -287,13 +290,7 @@
     }
 
     .hero-text h1 {
-        font-size: 28px;
-        margin-bottom: 6px;
-    }
-
-    .hero-text p {
-        font-size: 13px;
-        line-height: 1.5;
+        margin-bottom: 5px;
     }
 
     .content-section {
@@ -302,10 +299,6 @@
 
     .content-section .container {
         padding-bottom: 40px;
-    }
-
-    .section-intro h2 {
-        font-size: 25px;
     }
 
     .gallery-three,
