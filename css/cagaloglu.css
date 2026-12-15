@@ -1,9 +1,21 @@
+/* Transparent Header */
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+    background-color: transparent;
+    border-bottom: none;
+}
+
 /* Hero section - change background or padding here */
 .hero-banner {
     background-color: var(--dark);
     color: var(--background);
     border-bottom: 3px solid var(--gold);
-    padding: 45px 0 50px;
+    padding-top: 120px;
+    padding-bottom: 50px;
     text-align: center;
 }
 
@@ -33,13 +45,14 @@
 
 /* Photo + timeline layout */
 .place-detail {
-    padding: 50px 0 20px;
+    padding-top: 50px;
+    padding-bottom: 20px;
 }
 
 .place-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 44px;
+    gap: 45px;
     align-items: center;
 }
 
@@ -50,7 +63,8 @@
 }
 
 .layer-item {
-    padding: 18px 0;
+    padding-top: 20px;
+    padding-bottom: 20px;
     border-bottom: 1px solid var(--sand);
 }
 
@@ -70,13 +84,12 @@
     letter-spacing: 1px;
     text-transform: uppercase;
     color: var(--gold);
-    margin-bottom: 4px;
+    margin-bottom: 5px;
 }
 
 .layer-item h2 {
     font-size: 20px;
-    color: var(--dark);
-    margin-bottom: 6px;
+    margin-bottom: 5px;
 }
 
 .layer-item p {
@@ -95,7 +108,8 @@
 
 /* Bottom neighborhood section */
 .neighborhood-strip {
-    padding: 45px 0 10px;
+    padding-top: 45px;
+    padding-bottom: 10px;
 }
 
 .neighborhood-strip .container {
@@ -111,7 +125,6 @@
 
 .neighborhood-heading h2 {
     font-size: 28px;
-    color: var(--dark);
     margin-bottom: 10px;
 }
 
@@ -139,7 +152,6 @@
 
 .neighborhood-card img {
     width: 100%;
-    height: auto;
     display: block;
     border-radius: 5px;
     border: 1px solid var(--sand);
@@ -152,7 +164,6 @@
 .neighborhood-card strong {
     display: block;
     font-size: 16px;
-    color: var(--dark);
     margin-bottom: 5px;
 }
 
@@ -166,20 +177,15 @@
 @media (max-width: 900px) {
     .place-layout {
         grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .place-photo {
-        max-width: 520px;
-        margin-top: auto;
-        margin-right: auto;
-        margin-bottom: auto;
-        margin-left: auto;
     }
 }
 
 /* Mobile */
 @media (max-width: 650px) {
+    .hero-banner {
+        padding-top: 150px;
+    }
+
     .neighborhood-grid {
         grid-template-columns: 1fr;
     }

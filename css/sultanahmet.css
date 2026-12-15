@@ -1,8 +1,19 @@
+/* Transparent Header */
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+    background-color: transparent;
+    border-bottom: none;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
+
 /* Hero Section */
 .hero-section {
     position: relative;
-    width: 100%;
-    height: 90vh;
+    height: 100vh;
     min-height: 460px;
     overflow: hidden;
 }
@@ -28,7 +39,6 @@
     font-size: 13px;
     font-weight: 600;
     letter-spacing: 2px;
-    color: var(--background);
     margin-bottom: 10px;
     -webkit-text-stroke: 0.5px var(--dark);
     paint-order: stroke fill;
@@ -46,7 +56,6 @@
     font-size: 17px;
     font-weight: 500;
     line-height: 1.7;
-    color: var(--background);
     -webkit-text-stroke: 0.7px var(--dark);
     paint-order: stroke fill;
 }
@@ -60,9 +69,6 @@
 /* Content Sections */
 .content-section {
     padding-top: 55px;
-    padding-right: 0;
-    padding-bottom: 0;
-    padding-left: 0;
 }
 
 .content-section .container {
@@ -77,7 +83,6 @@
 
 .section-intro h2 {
     font-size: 30px;
-    color: var(--dark);
     margin-bottom: 10px;
 }
 
@@ -92,7 +97,6 @@
 .plan-section img,
 .details-section img {
     width: 100%;
-    height: auto;
     display: block;
     border-radius: 5px;
     border: 1px solid var(--sand);
@@ -109,9 +113,6 @@
 /* Section 2: Scale Model Spotlight Card */
 .plan-section {
     padding-top: 55px;
-    padding-right: 0;
-    padding-bottom: 0;
-    padding-left: 0;
 }
 
 .plan-card {
@@ -130,7 +131,6 @@
 
 .plan-text h2 {
     font-size: 30px;
-    color: var(--dark);
     margin-bottom: 15px;
 }
 
@@ -156,7 +156,6 @@
 .fact-box strong {
     display: block;
     font-size: 14px;
-    color: var(--dark);
     margin-bottom: 5px;
 }
 
@@ -194,7 +193,6 @@
 
 .center-note h3 {
     font-size: 21px;
-    color: var(--dark);
     margin-bottom: 10px;
 }
 
@@ -212,9 +210,7 @@
 /* Section 4: Craftsmanship Detail Cards */
 .details-section {
     padding-top: 55px;
-    padding-right: 0;
     padding-bottom: 10px;
-    padding-left: 0;
 }
 
 .details-grid {
@@ -240,7 +236,6 @@
 .detail-card strong {
     display: block;
     font-size: 16px;
-    color: var(--dark);
     margin-bottom: 5px;
 }
 
@@ -253,17 +248,10 @@
 /* Tablet */
 @media (max-width: 900px) {
     .hero-text {
-        left: 5%;
-        right: 5%;
-        bottom: 28px;
-        max-width: none;
+        right: 7%;
     }
 
-    .plan-card {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
+    .plan-card,
     .courtyard-grid,
     .dome-pair,
     .piers-grid,
@@ -274,36 +262,6 @@
 
 /* Mobile */
 @media (max-width: 650px) {
-    .hero-section {
-        height: auto;
-        min-height: 0;
-    }
-
-    .hero-section img {
-        height: auto;
-    }
-
-    .hero-text {
-        left: 16px;
-        right: 16px;
-        bottom: 16px;
-    }
-
-    .hero-tag {
-        margin-bottom: 5px;
-    }
-
-    .hero-text h1 {
-        margin-bottom: 5px;
-    }
-
-    .plan-card {
-        padding-top: 20px;
-        padding-right: 20px;
-        padding-bottom: 20px;
-        padding-left: 20px;
-    }
-
     .facts-grid {
         grid-template-columns: 1fr;
     }

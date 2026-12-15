@@ -1,12 +1,21 @@
+/* Transparent Header */
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+    background-color: transparent;
+    border-bottom: none;
+}
+
 /* Hero Banner */
 .hero-banner {
     background-color: var(--dark);
     color: var(--background);
     border-bottom: 3px solid var(--gold);
-    padding-top: 50px;
-    padding-right: 0;
+    padding-top: 120px;
     padding-bottom: 60px;
-    padding-left: 0;
 }
 
 .hero-banner .container,
@@ -39,7 +48,6 @@
 .hero-summary {
     font-size: 16px;
     line-height: 1.8;
-    color: var(--background);
     border-left: 3px solid var(--gold);
     padding-left: 20px;
 }
@@ -65,12 +73,10 @@
 
 .fact-box span {
     font-size: 14px;
-    color: var(--background);
 }
 
 .hero-photo img {
     width: 100%;
-    height: auto;
     border-radius: 6px;
     border: 2px solid var(--gold);
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.8);
@@ -86,9 +92,6 @@
 /* Shared Section Spacing & Image Rules */
 .arcades-section {
     padding-top: 55px;
-    padding-bottom: 0;
-    padding-right: 0;
-    padding-left: 0;
 }
 
 .arcades-section .container {
@@ -103,7 +106,6 @@
 
 .section-intro h2 {
     font-size: 30px;
-    color: var(--dark);
     margin-bottom: 10px;
 }
 
@@ -117,7 +119,6 @@
 .passages-section img,
 .stalls-section img {
     width: 100%;
-    height: auto;
     border: 1px solid var(--sand);
     border-radius: 5px;
 }
@@ -133,9 +134,6 @@
 /* Section 2: Alternating Editorial Cards */
 .passages-section {
     padding-top: 55px;
-    padding-bottom: 0;
-    padding-right: 0;
-    padding-left: 0;
 }
 
 .passages-section .container {
@@ -173,7 +171,6 @@
 
 .story-text h2 {
     font-size: 28px;
-    color: var(--dark);
     margin-bottom: 15px;
 }
 
@@ -198,9 +195,7 @@
 /* Section 3: Craft & Trade Cards */
 .stalls-section {
     padding-top: 55px;
-    padding-right: 0;
     padding-bottom: 10px;
-    padding-left: 0;
 }
 
 .stalls-grid {
@@ -226,7 +221,6 @@
 .stall-card strong {
     display: block;
     font-size: 16px;
-    color: var(--dark);
     margin-bottom: 5px;
 }
 
@@ -244,29 +238,17 @@
     .inside-card,
     .stalls-grid {
         grid-template-columns: 1fr;
-        gap: 30px;
     }
 }
 
 /* Mobile */
 @media (max-width: 650px) {
     .hero-banner {
-        padding-top: 35px;
-        padding-right: 0;
-        padding-bottom: 40px;
-        padding-left: 0;
+        padding-top: 150px;
     }
 
     .hero-facts,
     .photo-pair {
         grid-template-columns: 1fr;
-    }
-
-    .outside-card,
-    .inside-card {
-        padding-top: 20px;
-        padding-right: 20px;
-        padding-bottom: 20px;
-        padding-left: 20px;
     }
 }

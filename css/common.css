@@ -8,14 +8,6 @@
     --muted: #486E78;
 }
 
-/* Per-page subtle accent colors */
-body.page-yerebatan { --gold: #2E8B82; }
-body.page-ayasofya { --gold: #C18652; }
-body.page-sultanahmet { --gold: #3B7EA1; }
-body.page-kapalicarsi { --gold: #B85D3B; }
-body.page-topkapi { --gold: #8C6239; }
-body.page-cagaloglu { --gold: #9E5A47; }
-
 /* Reset & Base Styles */
 * {
     margin: 0;
@@ -75,9 +67,7 @@ a {
     color: var(--background);
     border-top: 3px solid var(--gold);
     padding-top: 40px;
-    padding-right: 0;
     padding-bottom: 30px;
-    padding-left: 0;
     margin-top: 70px;
     font-size: 15px;
 }
@@ -106,20 +96,15 @@ a {
 }
 
 .footer-col a,
-.footer-col p,
-.footer-right a,
 .footer-right p {
     font-size: 14px;
-    color: var(--background);
 }
 
-.footer-col a,
-.footer-right a {
+.footer-col a {
     transition: color 0.3s;
 }
 
-.footer-col a:hover,
-.footer-right a:hover {
+.footer-col a:hover {
     color: var(--sand);
 }
 
@@ -142,28 +127,23 @@ a {
 .container {
     width: 86%;
     max-width: 1500px;
-    margin-top: auto;
     margin-right: auto;
-    margin-bottom: auto;
     margin-left: auto;
 }
 
 .back-to-places {
     text-align: center;
     padding-top: 45px;
-    padding-right: 0;
-    padding-bottom: 0;
-    padding-left: 0;
 }
 
 .back-button {
     display: inline-block;
+    width: 200px;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
     background-color: var(--dark);
     color: var(--background);
-    padding-top: 15px;
-    padding-right: 30px;
-    padding-bottom: 15px;
-    padding-left: 30px;
     font-weight: 600;
     border-radius: 3px;
     transition: 0.3s;
@@ -171,7 +151,6 @@ a {
 
 .back-button:hover {
     background-color: var(--gold);
-    color: var(--background);
 }
 
 /* Mobile */
