@@ -1,8 +1,19 @@
+/* Transparent Header */
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+    background-color: transparent;
+    border-bottom: none;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
+
 /* Hero Section */
 .hero-section {
     position: relative;
-    width: 100%;
-    height: 90vh;
+    height: 100vh;
     min-height: 460px;
     overflow: hidden;
 }
@@ -11,7 +22,6 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
     display: block;
 }
 
@@ -43,9 +53,6 @@
 /* Content Section */
 .content-section {
     padding-top: 50px;
-    padding-bottom: 0;
-    padding-right: 0;
-    padding-left: 0;
 }
 
 .content-section .container {
@@ -62,7 +69,6 @@
 /* Keep original aspect ratio on gallery images */
 .content-section img {
     width: 100%;
-    height: auto;
     border-radius: 5px;
     border: 1px solid var(--sand);
 }
@@ -75,7 +81,6 @@
 
 .section-intro h2 {
     font-size: 30px;
-    color: var(--dark);
     margin-bottom: 10px;
 }
 
@@ -93,7 +98,6 @@
 
 .sub-intro h3 {
     font-size: 24px;
-    color: var(--dark);
     margin-bottom: 10px;
 }
 
@@ -111,12 +115,7 @@
 }
 
 .gallery-flag {
-    width: 100%;
     margin-bottom: 25px;
-}
-
-.gallery-wide {
-    width: 100%;
 }
 
 .armor-pair {
@@ -125,9 +124,7 @@
     gap: 35px;
     align-items: center;
     margin-top: 45px;
-    margin-right: 0;
     margin-bottom: 45px;
-    margin-left: 0;
 }
 
 .armor-pair-reverse {
@@ -136,9 +133,7 @@
     gap: 35px;
     align-items: center;
     margin-top: 45px;
-    margin-right: 0;
     margin-bottom: 45px;
-    margin-left: 0;
 }
 
 .pair-photos {
@@ -180,7 +175,6 @@
 .divan-card strong,
 .relic-card strong {
     font-size: 16px;
-    color: var(--dark);
     display: block;
     margin-bottom: 5px;
 }
@@ -200,7 +194,6 @@
 
 .pair-note h3 {
     font-size: 20px;
-    color: var(--dark);
     margin-bottom: 5px;
 }
 
@@ -212,21 +205,17 @@
 
 .center-text {
     text-align: center;
-    padding-top: 0;
     padding-right: 10px;
-    padding-bottom: 0;
     padding-left: 10px;
 }
 
 .center-text h2 {
     font-size: 28px;
-    color: var(--dark);
     margin-bottom: 15px;
 }
 
 .center-text h3 {
     font-size: 20px;
-    color: var(--dark);
     margin-bottom: 10px;
 }
 
@@ -248,59 +237,74 @@
     border-bottom: none;
 }
 
-/* Tablet Screens */
+/* Dark Museum Gallery Section */
+.dark-gallery {
+    background: linear-gradient(
+        to bottom,
+        #FFEED9 0px,
+        #E4D2BC 70px,
+        #AD9B88 150px,
+        #5C5046 230px,
+        #241F1B 320px,
+        #0D0C0B 420px,
+        #000000 540px,
+        #000000 100%
+    );
+    padding-top: 220px;
+    padding-bottom: 70px;
+}
+
+.dark-gallery .content-section .container {
+    border-bottom: 1px solid rgba(233, 197, 162, 0.25);
+}
+
+.dark-gallery .content-section:last-of-type .container {
+    border-bottom: none;
+}
+
+.dark-gallery .content-section img {
+    border: 1px solid rgba(193, 134, 82, 0.4);
+}
+
+.dark-gallery h2,
+.dark-gallery h3,
+.dark-gallery strong {
+    color: var(--background);
+}
+
+.dark-gallery p,
+.dark-gallery span {
+    color: var(--sand);
+}
+
+.dark-gallery .relic-card {
+    background-color: #141414;
+    border: 1px solid rgba(233, 197, 162, 0.25);
+}
+
+.dark-gallery .back-button {
+    border: 1px solid var(--gold);
+}
+
+.site-footer {
+    margin-top: 0;
+}
+
+/* Tablet */
 @media (max-width: 900px) {
     .hero-text {
-        left: 5%;
-        right: 5%;
-        bottom: 28px;
-        max-width: none;
+        right: 7%;
     }
 
     .armor-pair,
     .armor-pair-reverse,
     .center-text-row {
         grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .center-text {
-        padding-top: 0;
-        padding-right: 0;
-        padding-bottom: 0;
-        padding-left: 0;
     }
 }
 
-/* Mobile Screens */
+/* Mobile */
 @media (max-width: 650px) {
-    .hero-section {
-        height: auto;
-        min-height: 0;
-    }
-
-    .hero-section img {
-        height: auto;
-    }
-
-    .hero-text {
-        left: 16px;
-        right: 16px;
-        bottom: 16px;
-    }
-
-    .hero-text h1 {
-        margin-bottom: 5px;
-    }
-
-    .content-section {
-        padding-top: 40px;
-    }
-
-    .content-section .container {
-        padding-bottom: 40px;
-    }
-
     .gallery-three,
     .pair-photos {
         grid-template-columns: 1fr;

@@ -1,9 +1,7 @@
 /* Places Page Header */
 .places-section {
     padding-top: 50px;
-    padding-right: 0;
     padding-bottom: 20px;
-    padding-left: 0;
 }
 
 .places-section .container {
@@ -16,7 +14,6 @@
 
 .section-heading h1 {
     font-size: 38px;
-    color: var(--dark);
     margin-bottom: 10px;
 }
 
@@ -30,9 +27,7 @@
     align-items: center;
     gap: 40px;
     padding-top: 35px;
-    padding-right: 0;
     padding-bottom: 35px;
-    padding-left: 0;
     border-bottom: 1px solid var(--sand);
 }
 
@@ -52,7 +47,6 @@
 
 .place-text h2 {
     font-size: 32px;
-    color: var(--dark);
     margin-bottom: 15px;
 }
 
@@ -75,7 +69,6 @@
 @media (max-width: 900px) {
     .place-item {
         flex-direction: column;
-        align-items: flex-start;
         gap: 20px;
     }
 
