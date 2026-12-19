@@ -16,7 +16,7 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, serif;
     background-color: var(--background);
     color: var(--dark);
     line-height: 1.6;
@@ -123,6 +123,42 @@ a {
     margin-top: 5px;
 }
 
+.footer-references {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(233, 197, 162, 0.2);
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--sand);
+}
+
+.footer-references-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--background);
+    margin-bottom: 8px;
+}
+
+.footer-references p {
+    margin-bottom: 4px;
+}
+
+.footer-references p:last-child {
+    margin-bottom: 0;
+}
+
+.footer-references a {
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+.footer-references a:hover {
+    color: var(--background);
+}
+
 /* Shared Layout & Back Button */
 .container {
     width: 86%;
@@ -132,7 +168,10 @@ a {
 }
 
 .back-to-places {
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
     padding-top: 45px;
 }
 
@@ -151,6 +190,19 @@ a {
 
 .back-button:hover {
     background-color: var(--gold);
+}
+
+.location-button {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+.location-button:hover {
+    color: var(--gold);
 }
 
 /* Mobile */

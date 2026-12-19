@@ -102,12 +102,13 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 25px;
+    align-items: start;
 }
 
 .place-card {
-    background-color: var(--card);
-    border: 2px solid var(--sand);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    background-color: transparent;
+    border: 1px solid var(--sand);
+    box-shadow: none;
     overflow: hidden;
     border-radius: 5px;
     transition: 0.3s;
@@ -124,9 +125,13 @@
     object-fit: cover;
     object-position: center 20%;
     display: block;
+    border: none;
+    border-radius: 0;
 }
 
 .place-card figcaption {
+    background-color: var(--card);
+    border-radius: 0;
     padding-top: 20px;
     padding-right: 20px;
     padding-bottom: 20px;

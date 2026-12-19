@@ -60,43 +60,10 @@
     paint-order: stroke fill;
 }
 
-/* 4 quick facts below hero */
-.facts-bar {
-    background-color: var(--dark);
-    border-top: 3px solid var(--gold);
-    border-bottom: 3px solid var(--gold);
-    padding-top: 25px;
-    padding-bottom: 25px;
-}
-
-.facts-bar .container,
 .exterior-section .container,
 .narthex-section .container,
 .hall-section .container {
     max-width: 1180px;
-}
-
-.facts-strip {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    gap: 20px;
-}
-
-.fact-box {
-    border-left: 3px solid var(--gold);
-    padding-left: 15px;
-}
-
-.fact-box strong {
-    display: block;
-    font-size: 14px;
-    color: var(--sand);
-    margin-bottom: 5px;
-}
-
-.fact-box span {
-    font-size: 14px;
-    color: var(--background);
 }
 
 /* Shared Section Spacing & Image Rules */
@@ -142,48 +109,66 @@
     align-items: start;
 }
 
-/* Narthex cream box */
+/* Narthex Section */
 .narthex-section {
     padding-top: 55px;
 }
 
+.narthex-section .container {
+    padding-bottom: 55px;
+    border-bottom: 1px solid var(--sand);
+}
+
 .narthex-card {
-    background-color: var(--card);
-    border: 1px solid var(--sand);
-    border-radius: 6px;
-    padding-top: 35px;
-    padding-right: 35px;
-    padding-bottom: 35px;
-    padding-left: 35px;
+    background-color: transparent;
+    border: none;
+    padding: 0;
 }
 
 .narthex-header {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 30px;
-    align-items: end;
+    max-width: 720px;
     margin-bottom: 30px;
 }
 
 .narthex-header h2 {
     font-size: 30px;
-    line-height: 1.25;
+    margin-bottom: 10px;
 }
 
 .narthex-header p {
-    font-size: 15px;
+    font-size: 16px;
     color: var(--muted);
-    line-height: 1.8;
+    line-height: 1.75;
 }
 
 .narthex-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
+    gap: 25px;
+    align-items: start;
+}
+
+.narthex-item {
+    background-color: transparent;
+    border: 1px solid var(--sand);
+    border-radius: 6px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.narthex-item img {
+    display: block;
+    border: none;
+    border-radius: 0;
 }
 
 .narthex-item figcaption {
-    padding-top: 10px;
+    background-color: var(--card);
+    border-radius: 0;
+    padding-top: 15px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
 }
 
 .narthex-item strong {
@@ -205,31 +190,37 @@
 }
 
 .hall-pair {
-    display: grid;
-    grid-template-columns: 9fr 16fr;
-    gap: 20px;
-    margin-bottom: 25px;
-    align-items: start;
+    width: 100%;
+    margin-bottom: 30px;
 }
 
 .hall-details {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 25px;
+    align-items: start;
 }
 
 .hall-card {
-    background-color: var(--card);
+    background-color: transparent;
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding-top: 15px;
-    padding-right: 15px;
-    padding-bottom: 15px;
-    padding-left: 15px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.hall-card img {
+    border: none;
+    border-radius: 0;
 }
 
 .hall-card figcaption {
+    background-color: var(--card);
+    border-radius: 0;
     padding-top: 15px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
 }
 
 .hall-card strong {
@@ -250,22 +241,9 @@
         right: 7%;
     }
 
-    .facts-strip {
-        grid-template-columns: 1fr 1fr;
-    }
-
     .exterior-grid,
-    .narthex-header,
     .narthex-grid,
-    .hall-pair,
     .hall-details {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Mobile */
-@media (max-width: 650px) {
-    .facts-strip {
         grid-template-columns: 1fr;
     }
 }

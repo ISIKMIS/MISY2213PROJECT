@@ -110,19 +110,20 @@
     align-items: start;
 }
 
-/* Section 2: Scale Model Spotlight Card */
+/* Section 2: Scale Model Spotlight */
 .plan-section {
     padding-top: 55px;
 }
 
+.plan-section .container {
+    padding-bottom: 55px;
+    border-bottom: 1px solid var(--sand);
+}
+
 .plan-card {
-    background-color: var(--card);
-    border: 1px solid var(--sand);
-    border-radius: 6px;
-    padding-top: 35px;
-    padding-right: 35px;
-    padding-bottom: 35px;
-    padding-left: 35px;
+    background-color: transparent;
+    border: none;
+    padding: 0;
     display: grid;
     grid-template-columns: 1fr 1.25fr;
     gap: 40px;
@@ -135,33 +136,14 @@
 }
 
 .plan-text p {
-    font-size: 15px;
+    font-size: 16px;
     color: var(--muted);
     line-height: 1.8;
     margin-bottom: 15px;
 }
 
-.facts-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-top: 25px;
-}
-
-.fact-box {
-    border-left: 3px solid var(--gold);
-    padding-left: 15px;
-}
-
-.fact-box strong {
-    display: block;
-    font-size: 14px;
-    margin-bottom: 5px;
-}
-
-.fact-box span {
-    font-size: 14px;
-    color: var(--muted);
+.plan-text p:last-child {
+    margin-bottom: 0;
 }
 
 /* Section 3: Prayer Hall Domes and Piers */
@@ -217,20 +199,29 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 25px;
+    align-items: start;
 }
 
 .detail-card {
-    background-color: var(--card);
+    background-color: transparent;
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding-top: 15px;
-    padding-right: 15px;
-    padding-bottom: 15px;
-    padding-left: 15px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.detail-card img {
+    border: none;
+    border-radius: 0;
 }
 
 .detail-card figcaption {
+    background-color: var(--card);
+    border-radius: 0;
     padding-top: 15px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
 }
 
 .detail-card strong {
@@ -256,13 +247,6 @@
     .dome-pair,
     .piers-grid,
     .details-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Mobile */
-@media (max-width: 650px) {
-    .facts-grid {
         grid-template-columns: 1fr;
     }
 }
