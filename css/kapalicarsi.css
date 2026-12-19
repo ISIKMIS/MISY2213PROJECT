@@ -14,8 +14,12 @@
     background-color: var(--dark);
     color: var(--background);
     border-bottom: 3px solid var(--gold);
-    padding-top: 120px;
-    padding-bottom: 60px;
+    height: 100vh;
+    min-height: 560px;
+    padding-top: 90px;
+    padding-bottom: 25px;
+    display: flex;
+    align-items: center;
 }
 
 .hero-banner .container,
@@ -27,7 +31,7 @@
 
 .hero-grid {
     display: grid;
-    grid-template-columns: 1.25fr 0.85fr;
+    grid-template-columns: 1.15fr 0.95fr;
     gap: 45px;
     align-items: center;
 }
@@ -52,41 +56,25 @@
     padding-left: 20px;
 }
 
-.hero-facts {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-top: 30px;
+.hero-photo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
-.fact-box {
-    border-left: 3px solid var(--gold);
-    padding-left: 15px;
-}
-
-.fact-box strong {
+.hero-photo a {
     display: block;
-    font-size: 14px;
-    color: var(--sand);
-    margin-bottom: 5px;
-}
-
-.fact-box span {
-    font-size: 14px;
+    max-width: 100%;
 }
 
 .hero-photo img {
-    width: 100%;
+    width: auto;
+    max-width: 100%;
+    max-height: calc(100vh - 155px);
+    display: block;
     border-radius: 6px;
     border: 2px solid var(--gold);
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.8);
-}
-
-.hero-photo figcaption {
-    color: var(--sand);
-    font-size: 13px;
-    margin-top: 10px;
-    text-align: center;
 }
 
 /* Shared Section Spacing & Image Rules */
@@ -143,17 +131,13 @@
 
 .outside-card,
 .inside-card {
-    background-color: var(--card);
-    border: 1px solid var(--sand);
-    border-radius: 6px;
-    padding-top: 35px;
-    padding-right: 35px;
-    padding-bottom: 35px;
-    padding-left: 35px;
+    background-color: transparent;
+    border: none;
+    padding: 0;
     display: grid;
     gap: 35px;
     align-items: center;
-    margin-bottom: 30px;
+    margin-bottom: 55px;
 }
 
 .outside-card:last-child,
@@ -202,20 +186,30 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 25px;
+    align-items: start;
 }
 
 .stall-card {
-    background-color: var(--card);
+    background-color: transparent;
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding-top: 15px;
-    padding-right: 15px;
-    padding-bottom: 15px;
-    padding-left: 15px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.stall-card img {
+    display: block;
+    border: none;
+    border-radius: 0;
 }
 
 .stall-card figcaption {
+    background-color: var(--card);
+    border-radius: 0;
     padding-top: 15px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
 }
 
 .stall-card strong {
@@ -232,6 +226,17 @@
 
 /* Tablet */
 @media (max-width: 900px) {
+    .hero-banner {
+        height: auto;
+        padding-top: 120px;
+        padding-bottom: 50px;
+    }
+
+    .hero-photo img {
+        width: 100%;
+        max-height: none;
+    }
+
     .hero-grid,
     .arcade-grid,
     .outside-card,
@@ -247,7 +252,6 @@
         padding-top: 150px;
     }
 
-    .hero-facts,
     .photo-pair {
         grid-template-columns: 1fr;
     }

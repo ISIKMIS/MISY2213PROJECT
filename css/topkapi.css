@@ -112,6 +112,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 25px;
+    align-items: start;
 }
 
 .gallery-flag {
@@ -158,18 +159,28 @@
 /* Gallery Cards */
 .divan-card,
 .relic-card {
-    background-color: var(--card);
+    background-color: transparent;
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding-top: 15px;
-    padding-bottom: 15px;
-    padding-right: 15px;
-    padding-left: 15px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.divan-card img,
+.relic-card img {
+    display: block;
+    border: none;
+    border-radius: 0;
 }
 
 .divan-card figcaption,
 .relic-card figcaption {
+    background-color: var(--card);
+    border-radius: 0;
     padding-top: 15px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
 }
 
 .divan-card strong,
@@ -278,12 +289,40 @@
 }
 
 .dark-gallery .relic-card {
-    background-color: #141414;
-    border: 1px solid rgba(233, 197, 162, 0.25);
+    background-color: transparent;
+    border: 1px solid rgba(233, 197, 162, 0.35);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.dark-gallery .relic-card img {
+    border: none;
+    border-radius: 0;
+}
+
+.dark-gallery .relic-card figcaption {
+    background-color: transparent;
+    border-radius: 0;
+}
+
+.dark-gallery .relic-card strong {
+    color: var(--background);
+}
+
+.dark-gallery .relic-card span {
+    color: var(--sand);
 }
 
 .dark-gallery .back-button {
     border: 1px solid var(--gold);
+}
+
+.dark-gallery .location-button {
+    color: var(--sand);
+}
+
+.dark-gallery .location-button:hover {
+    color: var(--background);
 }
 
 .site-footer {

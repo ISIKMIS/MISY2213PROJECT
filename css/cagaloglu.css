@@ -136,29 +136,34 @@
 
 .neighborhood-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
+    grid-template-columns: minmax(0, 450px) minmax(0, 450px);
+    justify-content: space-between;
+    gap: 40px;
+    align-items: start;
 }
 
 .neighborhood-card {
-    background-color: var(--card);
+    background-color: transparent;
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding-top: 15px;
-    padding-right: 15px;
-    padding-bottom: 15px;
-    padding-left: 15px;
+    overflow: hidden;
+    padding: 0;
 }
 
 .neighborhood-card img {
     width: 100%;
     display: block;
-    border-radius: 5px;
-    border: 1px solid var(--sand);
+    border-radius: 0;
+    border: none;
 }
 
 .neighborhood-card figcaption {
+    background-color: var(--card);
+    border-radius: 0;
     padding-top: 15px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
 }
 
 .neighborhood-card strong {

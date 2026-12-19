@@ -132,22 +132,31 @@
 
 .medusa-gallery {
     display: grid;
-    grid-template-columns: 3fr 4fr 4fr;
+    grid-template-columns: 4fr 3fr 4fr;
     gap: 25px;
+    align-items: start;
 }
 
 .medusa-card {
-    background-color: var(--card);
+    background-color: transparent;
     border: 1px solid var(--sand);
     border-radius: 6px;
-    padding-top: 15px;
-    padding-right: 15px;
-    padding-bottom: 15px;
-    padding-left: 15px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.medusa-card img {
+    border: none;
+    border-radius: 0;
 }
 
 .medusa-card figcaption {
+    background-color: var(--card);
+    border-radius: 0;
     padding-top: 15px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
 }
 
 .medusa-card strong {
