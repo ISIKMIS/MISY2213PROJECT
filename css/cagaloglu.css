@@ -9,7 +9,7 @@
     border-bottom: none;
 }
 
-/* Hero section - change background or padding here */
+/* Hero */
 .hero-banner {
     background-color: var(--dark);
     color: var(--background);
@@ -31,7 +31,6 @@
     margin-bottom: 10px;
 }
 
-/* Main page title size */
 .hero-banner h1 {
     font-size: 44px;
     line-height: 1.15;
@@ -43,7 +42,7 @@
     color: var(--sand);
 }
 
-/* Photo + timeline layout */
+/* Photo & Timeline */
 .place-detail {
     padding-top: 50px;
     padding-bottom: 20px;
@@ -56,7 +55,7 @@
     align-items: center;
 }
 
-/* Vertical line on the left of the 4 layers */
+/* Timeline border */
 .layers-timeline {
     border-left: 3px solid var(--gold);
     padding-left: 25px;
@@ -100,13 +99,12 @@
 
 .place-photo img {
     width: 100%;
-    display: block;
     border-radius: 5px;
     border: 2px solid var(--sand);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
-/* Bottom neighborhood section */
+/* Neighborhood */
 .neighborhood-strip {
     padding-top: 45px;
     padding-bottom: 10px;
@@ -143,23 +141,18 @@
 }
 
 .neighborhood-card {
-    background-color: transparent;
     border: 1px solid var(--sand);
     border-radius: 6px;
     overflow: hidden;
-    padding: 0;
 }
 
 .neighborhood-card img {
     width: 100%;
     display: block;
-    border-radius: 0;
-    border: none;
 }
 
 .neighborhood-card figcaption {
     background-color: var(--card);
-    border-radius: 0;
     padding-top: 15px;
     padding-right: 18px;
     padding-bottom: 18px;

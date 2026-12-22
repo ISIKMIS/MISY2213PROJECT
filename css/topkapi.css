@@ -10,7 +10,7 @@
     text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
 }
 
-/* Hero Section */
+/* Hero */
 .hero-section {
     position: relative;
     height: 100vh;
@@ -22,7 +22,6 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    display: block;
 }
 
 .hero-text {
@@ -50,7 +49,7 @@
     paint-order: stroke fill;
 }
 
-/* Content Section */
+/* Content */
 .content-section {
     padding-top: 50px;
 }
@@ -66,14 +65,14 @@
     padding-bottom: 10px;
 }
 
-/* Keep original aspect ratio on gallery images */
+/* Keep original aspect ratio */
 .content-section img {
     width: 100%;
     border-radius: 5px;
     border: 1px solid var(--sand);
 }
 
-/* Section Headings & Intro Text */
+/* Intro Text */
 .section-intro {
     max-width: 740px;
     margin-bottom: 30px;
@@ -107,7 +106,7 @@
     line-height: 1.75;
 }
 
-/* Image & Text Layouts (Side-by-Side & Stacked) */
+/* Grids */
 .gallery-three {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -121,7 +120,7 @@
 
 .armor-pair {
     display: grid;
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: 7fr 5fr;
     gap: 35px;
     align-items: center;
     margin-top: 45px;
@@ -130,7 +129,7 @@
 
 .armor-pair-reverse {
     display: grid;
-    grid-template-columns: 1fr 1.4fr;
+    grid-template-columns: 5fr 7fr;
     gap: 35px;
     align-items: center;
     margin-top: 45px;
@@ -151,7 +150,7 @@
 
 .center-text-row {
     display: grid;
-    grid-template-columns: 1.1fr 1fr 1.1fr;
+    grid-template-columns: 11fr 10fr 11fr;
     gap: 30px;
     align-items: center;
 }
@@ -159,11 +158,9 @@
 /* Gallery Cards */
 .divan-card,
 .relic-card {
-    background-color: transparent;
     border: 1px solid var(--sand);
     border-radius: 6px;
     overflow: hidden;
-    padding: 0;
 }
 
 .divan-card img,
@@ -176,7 +173,6 @@
 .divan-card figcaption,
 .relic-card figcaption {
     background-color: var(--card);
-    border-radius: 0;
     padding-top: 15px;
     padding-right: 18px;
     padding-bottom: 18px;
@@ -197,7 +193,7 @@
     line-height: 1.6;
 }
 
-/* Armor Notes & Center Text Blocks */
+/* Text Blocks */
 .pair-note {
     border-left: 3px solid var(--gold);
     padding-left: 15px;
@@ -248,7 +244,7 @@
     border-bottom: none;
 }
 
-/* Dark Museum Gallery Section */
+/* Dark Gallery */
 .dark-gallery {
     background: linear-gradient(
         to bottom,
@@ -289,7 +285,6 @@
 }
 
 .dark-gallery .relic-card {
-    background-color: transparent;
     border: 1px solid rgba(233, 197, 162, 0.35);
     border-radius: 6px;
     overflow: hidden;
@@ -302,7 +297,6 @@
 
 .dark-gallery .relic-card figcaption {
     background-color: transparent;
-    border-radius: 0;
 }
 
 .dark-gallery .relic-card strong {
