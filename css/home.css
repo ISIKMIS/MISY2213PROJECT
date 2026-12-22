@@ -1,4 +1,4 @@
-/* Transparent Home Header */
+/* Transparent Header */
 .site-header {
     position: absolute;
     top: 0;
@@ -9,7 +9,7 @@
     border-bottom: none;
 }
 
-/* Hero Video Section */
+/* Hero */
 .hero {
     position: relative;
     height: 100vh;
@@ -79,7 +79,7 @@
     background-color: var(--gold);
 }
 
-/* Featured Places Section */
+/* Featured Places */
 .featured {
     padding-top: 80px;
     padding-bottom: 55px;
@@ -106,9 +106,7 @@
 }
 
 .place-card {
-    background-color: transparent;
     border: 1px solid var(--sand);
-    box-shadow: none;
     overflow: hidden;
     border-radius: 5px;
     transition: 0.3s;
@@ -125,13 +123,10 @@
     object-fit: cover;
     object-position: center 20%;
     display: block;
-    border: none;
-    border-radius: 0;
 }
 
 .place-card figcaption {
     background-color: var(--card);
-    border-radius: 0;
     padding-top: 20px;
     padding-right: 20px;
     padding-bottom: 20px;
@@ -172,7 +167,7 @@
     background-color: var(--gold);
 }
 
-/* Along the Historic Streets Gallery */
+/* Street Moments */
 .street-moments {
     padding-bottom: 25px;
 }
@@ -191,7 +186,6 @@
 
 .moments-grid img {
     width: 100%;
-    display: block;
     border-radius: 5px;
     border: 1px solid var(--sand);
 }

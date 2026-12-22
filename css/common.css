@@ -1,4 +1,4 @@
-/* Color Variables */
+/* Colors */
 :root {
     --background: #FFEED9;
     --dark: #1A4C59;
@@ -8,7 +8,7 @@
     --muted: #486E78;
 }
 
-/* Reset & Base Styles */
+/* Base */
 * {
     margin: 0;
     padding: 0;
@@ -27,7 +27,7 @@ a {
     color: inherit;
 }
 
-/* Site Header & Navigation */
+/* Header */
 .site-header {
     background-color: var(--dark);
     color: var(--background);
@@ -61,7 +61,7 @@ a {
     color: var(--sand);
 }
 
-/* Site Footer */
+/* Footer */
 .site-footer {
     background-color: var(--dark);
     color: var(--background);
@@ -159,7 +159,7 @@ a {
     color: var(--background);
 }
 
-/* Shared Layout & Back Button */
+/* Container & Buttons */
 .container {
     width: 86%;
     max-width: 1500px;
