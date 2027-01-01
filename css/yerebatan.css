@@ -42,7 +42,7 @@
 }
 
 .hero-text p {
-    font-size: 17px;
+    font-size: 19px;
     font-weight: 500;
     line-height: 1.7;
     -webkit-text-stroke: 0.7px var(--dark);
@@ -76,7 +76,7 @@
 }
 
 .section-intro p {
-    font-size: 16px;
+    font-size: 18px;
     color: var(--muted);
     line-height: 1.75;
 }
@@ -157,12 +157,12 @@
 
 .medusa-card strong {
     display: block;
-    font-size: 16px;
+    font-size: 18px;
     margin-bottom: 5px;
 }
 
 .medusa-card span {
-    font-size: 14px;
+    font-size: 16px;
     color: var(--muted);
     line-height: 1.6;
 }
@@ -178,7 +178,7 @@
 }
 
 .medusa-text p {
-    font-size: 16px;
+    font-size: 18px;
     color: var(--muted);
     line-height: 1.8;
 }
