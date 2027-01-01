@@ -38,7 +38,7 @@
 }
 
 .hero-slogan {
-    font-size: 16px;
+    font-size: 18px;
     color: var(--sand);
 }
 
@@ -92,7 +92,7 @@
 }
 
 .layer-item p {
-    font-size: 15px;
+    font-size: 17px;
     color: var(--muted);
     line-height: 1.7;
 }
@@ -127,7 +127,7 @@
 }
 
 .neighborhood-heading p {
-    font-size: 16px;
+    font-size: 18px;
     color: var(--muted);
     line-height: 1.75;
 }
@@ -161,12 +161,12 @@
 
 .neighborhood-card strong {
     display: block;
-    font-size: 16px;
+    font-size: 18px;
     margin-bottom: 5px;
 }
 
 .neighborhood-card span {
-    font-size: 14px;
+    font-size: 16px;
     color: var(--muted);
     line-height: 1.6;
 }

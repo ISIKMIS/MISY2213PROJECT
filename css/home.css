@@ -57,7 +57,7 @@
 }
 
 .hero p {
-    font-size: 17px;
+    font-size: 19px;
     margin-bottom: 30px;
     max-width: 550px;
 }
@@ -95,6 +95,7 @@
 }
 
 .section-heading p {
+    font-size: 18px;
     color: var(--muted);
 }
 
@@ -141,7 +142,7 @@
 
 .place-card span {
     display: block;
-    font-size: 14px;
+    font-size: 16px;
     color: var(--muted);
 }
 
